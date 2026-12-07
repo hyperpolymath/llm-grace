@@ -4,5 +4,5 @@
   (version "1.0.0")
   (name "llm-grace")
   (type "library")
-  (purpose "{{REPO_DESCRIPTION}}")
+  (purpose "Graceful degradation for concurrent LLM/agent terminals: cheap signature-based load-shedding with a crash-safe ledger and legible post-mortems")
   (related-projects))
