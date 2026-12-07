@@ -100,7 +100,6 @@ path = [
   ".github/workflows/scorecard-enforcer.yml",
   ".github/workflows/scorecard.yml",
   ".github/workflows/secret-scanner.yml",
-  ".github/workflows/skeleton-drift.yml",
   ".github/workflows/static-analysis-gate.yml",
 ]
 SPDX-FileCopyrightText = "2026 Jonathan D.A. Jewell (hyperpolymath)"
