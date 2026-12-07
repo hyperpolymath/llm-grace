@@ -52,3 +52,13 @@ robot-repo-automaton skeleton emit .
 
 Never edit the derived copies in this repo directly — the drift CI will
 reject it.
+
+== Status: drift check retired in this repository
+
+NOTE: `.github/workflows/skeleton-drift.yml` has been retired here. The
+generator's `skeleton emit` and `skeleton check` operate on the
+*uninstantiated* template, so applying them to this instantiated project
+reported drift for files that are legitimately project-specific (for example
+the 692-line `Justfile` and the pinned `.tool-versions`). Do not regenerate
+those files from the template. The "Never edit the derived copies" rule above
+describes the template repository, not this project.
