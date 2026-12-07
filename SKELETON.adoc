@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: CC-BY-SA-4.0
 = RSR Skeleton: Generator-Derived
 
-The RSR *required-files set* in this repository is **not hand-maintained**.
-It is the canonical output of the skeleton generator in
+In the RSR template repository, the RSR *required-files set* is **not
+hand-maintained**. It is the canonical output of the skeleton generator in
 https://github.com/hyperpolymath/gitbot-fleet[`hyperpolymath/gitbot-fleet`]
-(`robot-repo-automaton skeleton`), and the
-`.github/workflows/skeleton-drift.yml` CI job fails if the two diverge —
-from either side.
+(`robot-repo-automaton skeleton`), and a drift CI job there fails if the two
+diverge, from either side. This project is an instantiated copy: that job has
+been retired here (see <<retired>>), and the files below are maintained
+as ordinary project files.
 
 This closes the structural fix deferred by
 https://github.com/hyperpolymath/rsr-template-repo/issues/45[#45] /
@@ -42,13 +43,20 @@ separately and is out of scope for #48.
 
 == To change a required file
 
-Edit the canonical copy in
-`gitbot-fleet:robot-repo-automaton/templates/skeleton/`, then regenerate:
+In *this project*, edit the file directly like any other project file. Do not
+regenerate it with `robot-repo-automaton skeleton emit`: that command writes
+the uninstantiated template and would replace project content with template
+placeholders.
 
-[source,sh]
-----
-robot-repo-automaton skeleton emit .
-----
+To change the canonical template itself, work in the template repository and
+in `gitbot-fleet:robot-repo-automaton/templates/skeleton/`, not here.
 
-Never edit the derived copies in this repo directly — the drift CI will
-reject it.
+[[retired]]
+== Status: drift check retired in this repository
+
+NOTE: `.github/workflows/skeleton-drift.yml` has been retired here. The
+generator's `skeleton emit` and `skeleton check` operate on the
+*uninstantiated* template, so applying them to this instantiated project
+reported drift for files that are legitimately project-specific (for example
+the 692-line `Justfile` and the pinned `.tool-versions`). Do not regenerate
+those files from the template.
