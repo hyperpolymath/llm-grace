@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: MPL-2.0
+#
+# mint-verbatim.txt — files whose brace-token fixtures are deliberate, so that
+# scripts/check-no-placeholders.sh does not read them as unfilled placeholders.
+# Same mechanism as rsr-template-repo's .machine_readable/mint-verbatim.txt;
+# llm-grace only lists the one fixture it actually carries.
+# One repository-relative path per line; `#` starts a comment.
+
+tests/e2e/template_instantiation_test.sh   # token answer list is the test's input
