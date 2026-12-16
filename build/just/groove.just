@@ -42,10 +42,10 @@ groove-setup:
     sed -i "s/(port 0)/(port ${PORT})/" "$MANIFEST"
 
     # Update API surface flags
-    [[ "${GRPC,,}" == "y" ]] && sed -i 's/(grpc.*enabled false)/(grpc    (enabled true)/' "$MANIFEST"
-    [[ "${GRAPHQL,,}" == "y" ]] && sed -i 's/(graphql.*enabled false)/(graphql (enabled true)/' "$MANIFEST"
-    [[ "${WS,,}" == "y" ]] && sed -i 's/(websocket.*enabled false)/(websocket (enabled true)/' "$MANIFEST"
-    [[ "${SSE,,}" == "y" ]] && sed -i 's/(sse.*enabled false)/(sse     (enabled true)/' "$MANIFEST"
+    [[ "$(printf '%s' "$GRPC" | tr '[:upper:]' '[:lower:]')" == "y" ]] && sed -i 's/(grpc.*enabled false)/(grpc    (enabled true)/' "$MANIFEST"
+    [[ "$(printf '%s' "$GRAPHQL" | tr '[:upper:]' '[:lower:]')" == "y" ]] && sed -i 's/(graphql.*enabled false)/(graphql (enabled true)/' "$MANIFEST"
+    [[ "$(printf '%s' "$WS" | tr '[:upper:]' '[:lower:]')" == "y" ]] && sed -i 's/(websocket.*enabled false)/(websocket (enabled true)/' "$MANIFEST"
+    [[ "$(printf '%s' "$SSE" | tr '[:upper:]' '[:lower:]')" == "y" ]] && sed -i 's/(sse.*enabled false)/(sse     (enabled true)/' "$MANIFEST"
 
     echo ""
     echo "Groove manifest updated: $MANIFEST"
