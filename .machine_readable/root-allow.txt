@@ -32,6 +32,8 @@ CHANGELOG.adoc             # Current changelog after the AsciiDoc migration.
 # ─── Build entry points (must live at root for their tooling) ────────────────
 Justfile                   # delegates phases to build/just/*.just
 coordination.k9            # repo-local session binding (template-mandated)
+llm-grace_chora.deed       # the repo deed (one deed per repo, standards#837)
+.proven.toml               # Proven umbrella manifest (schema proven/manifest/v1)
 
 # ─── Conventional dotfiles (tool-required at root) ───────────────────────────
 CLAUDE.md                   # Provider-specific pointer to the canonical AI conventions.

@@ -1,0 +1,42 @@
+;; SPDX-License-Identifier: MPL-2.0
+;; SPDX-FileCopyrightText: 2026 Jonathan D.A. Jewell (hyperpolymath) <j.d.a.jewell@open.ac.uk>
+;
+; The repo deed of llm-grace (one deed per repo, standards#837).
+; Identity, lineage and status are translated from
+; .machine_readable/CLADE.a2ml (corrected 2026-07-17) and the purpose in
+; .machine_readable/ECOSYSTEM.a2ml: graceful degradation for concurrent
+; LLM/agent terminals, cheap signature-based load-shedding with a
+; crash-safe ledger and legible post-mortems. CLADE.a2ml records that
+; llm-grace is NOT registered in gv-clade-index/chora-registry, so no
+; (clade ...) placement is asserted here; registration is the owner's act.
+; :repo-uuid is minted once as the ADR-008 profile C UUIDv8 of the birth
+; path in the chora-registry domain (uuid-v8 chora-registry
+; github.com/hyperpolymath/llm-grace); it is not the retired CLADE UUIDv5.
+; :beholding-chora is the hyperpolymath estate chora id.
+(repo-deed
+  :schema-version "1.0.0"
+  :canonical-name "llm-grace"
+  :repo-uuid #uuid"bc597c25-b0ef-87f4-9270-7eec34365d35"
+  :beholding-chora #uuid"0889b37b-defb-831f-973c-e119500db00e"
+
+  (identity :primary-forge github
+            :owner "hyperpolymath"
+            :prefixed-name "ax-llm-grace")
+
+  (forges :github "hyperpolymath/llm-grace"
+          :gitlab ""
+          :bitbucket "")
+
+  (lineage :type standalone
+           :parent ""
+           :born "2026-05-18"
+           :previous-names ()
+           :instantiated-from "rsr-template-repo")
+
+  (status :phase active
+          :present #t
+          :aliases ()
+          :merged-into ""
+          :superseded-by ""
+          :successors ()
+          :ended ""))

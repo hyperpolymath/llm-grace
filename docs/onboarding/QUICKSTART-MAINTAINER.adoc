@@ -1,25 +1,26 @@
 // SPDX-License-Identifier: CC-BY-SA-4.0
 // Template: QUICKSTART-MAINTAINER.adoc — packaging, deploying, and maintaining
-// Replace rsr-template-repo, llm-grace, {{DEPS}} with actuals
-= rsr-template-repo — Quick Start for Platform Maintainers
+= llm-grace — Quick Start for Platform Maintainers
 :toc:
 :toclevels: 2
 
 == Overview
 
-This guide covers packaging, deploying, and maintaining rsr-template-repo for
+This guide covers packaging, deploying, and maintaining llm-grace for
 distribution on your platform.
 
 == Runtime Dependencies
 
-{{DEPS}}
+* Linux, for the `/proc` counters the monitor reads as load signatures
+* LMDB shared library (`liblmdb`), for the shared crash-safe ledger
+* Zig 0.15.2, to build and test the core (see `scripts/test-core.sh`)
 
 == Build from Source
 
 [source,bash]
 ----
-git clone https://github.com/hyperpolymath/rsr-template-repo.git
-cd rsr-template-repo
+git clone https://github.com/hyperpolymath/llm-grace.git
+cd llm-grace
 just build-release
 ----
 
@@ -46,7 +47,7 @@ nix build
 [source,bash]
 ----
 just stapeln-export    # Generates Containerfile
-podman build -t rsr-template-repo .
+podman build -t llm-grace .
 ----
 
 === Manual Package
@@ -125,5 +126,5 @@ Each instance has isolated config, data, and logs.
 
 == Reporting Issues
 
-* Upstream: https://github.com/hyperpolymath/rsr-template-repo/issues
+* Upstream: https://github.com/hyperpolymath/llm-grace/issues
 * With diagnostic: `just help-me` (pre-fills context)
