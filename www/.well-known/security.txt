@@ -4,7 +4,6 @@
 
 Contact: mailto:j.d.a.jewell@open.ac.uk
 Expires: 2026-12-31T23:59:59.000Z
-Encryption: {{PGP_KEY_URL}}
 Preferred-Languages: en
 Canonical: https://github.com/hyperpolymath/llm-grace/.well-known/security.txt
 Policy: https://github.com/hyperpolymath/llm-grace/blob/main/SECURITY.md

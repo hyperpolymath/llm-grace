@@ -31,3 +31,4 @@ docs/RSR_OUTLINE.adoc	AffineScript
 .github/label-classifier.json	AffineScript
 .github/labels.json	AffineScript
 .github/scripts/classify-issue.jq	AffineScript
+docs/practice/AI-CONVENTIONS.adoc	AffineScript

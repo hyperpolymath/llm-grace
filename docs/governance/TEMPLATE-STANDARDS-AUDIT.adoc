@@ -27,10 +27,10 @@ Inventory snapshot at audit time:
 
 | Placeholder badge tokens in README
 | `README.adoc`
-| `{{OPENSSF_PROJECT_ID}}`, `hyperpolymath`, `llm-grace`
-| placeholder
-| Template placeholders are intentional pre-bootstrap content.
-| Keep; document clearly as template tokens.
+| `hyperpolymath`, `llm-grace`
+| outdated
+| Template placeholders were intentional pre-bootstrap content; the OpenSSF badge token is no longer in README.adoc.
+| None; token removed.
 
 | Docs links used `.adoc` files not present
 | legacy `README.adoc` (pre-migration)

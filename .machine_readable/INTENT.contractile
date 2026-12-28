@@ -1,5 +1,5 @@
 ; SPDX-License-Identifier: MPL-2.0
-; INTENT.contractile — Purpose and scope for rsr-template-repo
+; INTENT.contractile — Purpose and scope for llm-grace
 ; Helps LLM/SLM agents understand what this repo IS and IS NOT.
 ;
 ; Part of the contractile family: MUST, TRUST, DUST, INTENT, ADJUST
@@ -31,7 +31,7 @@
 
 (intent-contractile
   (version "1.0.0")
-  (repo "rsr-template-repo")
+  (repo "llm-grace")
 
   ; === Purpose (what this repo IS) ===
   (purpose
@@ -66,7 +66,7 @@
   ; === Ecosystem Position ===
   (ecosystem
     (belongs-to "standalone")
-    (depends-on ("{{DEP1}}" "{{DEP2}}"))
-    (depended-on-by ("{{CONSUMER1}}" "{{CONSUMER2}}"))
+    (depends-on ("LMDB" "Zig"))
+    (depended-on-by ())
   )
 )
